@@ -1,0 +1,357 @@
+{
+  "namespace": "Amazon.Ads.Sponsored.Brands",
+  "module": "Amazon Ads Sponsored Brands",
+  "outer": "Amazon Ads",
+  "omitted": [
+    "Amazon-Ads-ClientId"
+  ],
+  "operations": {
+    "POST /adsApi/v1/create/adExtensions": "create",
+    "POST /adsApi/v1/create/adGroups": "create",
+    "POST /adsApi/v1/create/ads": "create",
+    "POST /adsApi/v1/create/advertisingDealTargets/sb": "create",
+    "POST /adsApi/v1/create/advertisingDeals/sb": "create",
+    "POST /adsApi/v1/create/brandedKeywordsPricings/sb": "create",
+    "POST /adsApi/v1/create/campaigns": "create",
+    "POST /adsApi/v1/create/keywordReservationValidations/sb": "create",
+    "POST /adsApi/v1/create/recommendations/sb": "create",
+    "POST /adsApi/v1/create/reservedTargetPricings/sb": "create",
+    "POST /adsApi/v1/create/targets": "create",
+    "POST /adsApi/v1/delete/adGroups": "delete",
+    "POST /adsApi/v1/delete/ads": "delete",
+    "POST /adsApi/v1/delete/advertisingDealTargets/sb": "delete",
+    "POST /adsApi/v1/delete/advertisingDeals/sb": "delete",
+    "POST /adsApi/v1/delete/campaigns": "delete",
+    "POST /adsApi/v1/delete/targets": "delete",
+    "POST /adsApi/v1/query/adExtensions": "query",
+    "POST /adsApi/v1/query/adGroups": "query",
+    "POST /adsApi/v1/query/ads": "query",
+    "POST /adsApi/v1/query/advertisingDealTargets/sb": "query",
+    "POST /adsApi/v1/query/advertisingDeals/sb": "query",
+    "POST /adsApi/v1/query/campaigns": "query",
+    "POST /adsApi/v1/query/recommendationTypes/sb": "query",
+    "POST /adsApi/v1/query/targets": "query",
+    "POST /adsApi/v1/update/adExtensions": "update",
+    "POST /adsApi/v1/update/adGroups": "update",
+    "POST /adsApi/v1/update/ads": "update",
+    "POST /adsApi/v1/update/advertisingDeals/sb": "update",
+    "POST /adsApi/v1/update/campaigns": "update",
+    "POST /adsApi/v1/update/targets": "update"
+  },
+  "properties": {
+    "Amazon-Ads-AccountId": "account",
+    "Amazon-Advertising-API-Scope": "profile"
+  },
+  "types": {
+    "SBAd": "Ad",
+    "SBAdAdGroupIdFilter": "AdAdGroupIdFilter",
+    "SBAdAdIdFilter": "AdAdIdFilter",
+    "SBAdAdProductFilter": "AdAdProductFilter",
+    "SBAdCampaignIdFilter": "AdCampaignIdFilter",
+    "SBAdCreate": "AdCreate",
+    "SBAdExtension": "AdExtension",
+    "SBAdExtensionAdExtensionIdFilter": "AdExtensionAdExtensionIdFilter",
+    "SBAdExtensionAdExtensionStatusFilter": "AdExtensionAdExtensionStatusFilter",
+    "SBAdExtensionAdExtensionTypeFilter": "AdExtensionAdExtensionTypeFilter",
+    "SBAdExtensionAdGroupIdFilter": "AdExtensionAdGroupIdFilter",
+    "SBAdExtensionAdIdFilter": "AdExtensionAdIdFilter",
+    "SBAdExtensionAdProductFilter": "AdExtensionAdProductFilter",
+    "SBAdExtensionCreate": "AdExtensionCreate",
+    "SBAdExtensionMultiStatusResponse": "AdExtensionMultiStatusResponse",
+    "SBAdExtensionMultiStatusSuccess": "AdExtensionMultiStatusSuccess",
+    "SBAdExtensionStateFilter": "AdExtensionStateFilter",
+    "SBAdExtensionSuccessResponse": "AdExtensionSuccessResponse",
+    "SBAdExtensionUpdate": "AdExtensionUpdate",
+    "SBAdGroup": "AdGroup",
+    "SBAdGroupAdGroupIdFilter": "AdGroupAdGroupIdFilter",
+    "SBAdGroupAdProductFilter": "AdGroupAdProductFilter",
+    "SBAdGroupCampaignIdFilter": "AdGroupCampaignIdFilter",
+    "SBAdGroupCreate": "AdGroupCreate",
+    "SBAdGroupMultiStatusResponse": "AdGroupMultiStatusResponse",
+    "SBAdGroupMultiStatusSuccess": "AdGroupMultiStatusSuccess",
+    "SBAdGroupNameFilter": "AdGroupNameFilter",
+    "SBAdGroupStateFilter": "AdGroupStateFilter",
+    "SBAdGroupSuccessResponse": "AdGroupSuccessResponse",
+    "SBAdGroupUpdate": "AdGroupUpdate",
+    "SBAdMultiStatusResponse": "AdMultiStatusResponse",
+    "SBAdMultiStatusSuccess": "AdMultiStatusSuccess",
+    "SBAdNameFilter": "AdNameFilter",
+    "SBAdStateFilter": "AdStateFilter",
+    "SBAdSuccessResponse": "AdSuccessResponse",
+    "SBAdUpdate": "AdUpdate",
+    "SBAdvertisedProducts": "AdvertisedProducts",
+    "SBAdvertisingDeal": "AdvertisingDeal",
+    "SBAdvertisingDealAdvertisingDealIdFilter": "AdvertisingDealAdvertisingDealIdFilter",
+    "SBAdvertisingDealBrandedKeywordTargetDetails": "AdvertisingDealBrandedKeywordTargetDetails",
+    "SBAdvertisingDealCreate": "AdvertisingDealCreate",
+    "SBAdvertisingDealMultiStatusResponse": "AdvertisingDealMultiStatusResponse",
+    "SBAdvertisingDealMultiStatusSuccess": "AdvertisingDealMultiStatusSuccess",
+    "SBAdvertisingDealNameFilter": "AdvertisingDealNameFilter",
+    "SBAdvertisingDealPrice": "AdvertisingDealPrice",
+    "SBAdvertisingDealStatus": "AdvertisingDealStatus",
+    "SBAdvertisingDealSuccessResponse": "AdvertisingDealSuccessResponse",
+    "SBAdvertisingDealTarget": "AdvertisingDealTarget",
+    "SBAdvertisingDealTargetAdvertisingDealIdFilter": "AdvertisingDealTargetAdvertisingDealIdFilter",
+    "SBAdvertisingDealTargetCreate": "AdvertisingDealTargetCreate",
+    "SBAdvertisingDealTargetMultiStatusResponse": "AdvertisingDealTargetMultiStatusResponse",
+    "SBAdvertisingDealTargetMultiStatusSuccess": "AdvertisingDealTargetMultiStatusSuccess",
+    "SBAdvertisingDealTargetSuccessResponse": "AdvertisingDealTargetSuccessResponse",
+    "SBAdvertisingDealUpdate": "AdvertisingDealUpdate",
+    "SBAudienceBidAdjustment": "AudienceBidAdjustment",
+    "SBAutoCollectionSettings": "AutoCollectionSettings",
+    "SBAutoCreationSettings": "AutoCreationSettings",
+    "SBBidAdjustments": "BidAdjustments",
+    "SBBidSettings": "BidSettings",
+    "SBBrandAlternateId": "BrandAlternateId",
+    "SBBrandGalleryCardCreativeElement": "BrandGalleryCardCreativeElement",
+    "SBBrandGallerySettings": "BrandGallerySettings",
+    "SBBrandedKeyword": "BrandedKeyword",
+    "SBBrandedKeywordList": "BrandedKeywordList",
+    "SBBrandedKeywordRecommendationTypeDetails": "BrandedKeywordRecommendationTypeDetails",
+    "SBBrandedKeywordsPricing": "BrandedKeywordsPricing",
+    "SBBrandedKeywordsPricingCreate": "BrandedKeywordsPricingCreate",
+    "SBBrandedKeywordsPricingMultiStatusResponse": "BrandedKeywordsPricingMultiStatusResponse",
+    "SBBrandedKeywordsPricingMultiStatusSuccess": "BrandedKeywordsPricingMultiStatusSuccess",
+    "SBBudget": "Budget",
+    "SBCampaign": "Campaign",
+    "SBCampaignAdProductFilter": "CampaignAdProductFilter",
+    "SBCampaignCampaignIdFilter": "CampaignCampaignIdFilter",
+    "SBCampaignCreate": "CampaignCreate",
+    "SBCampaignGoalFilter": "CampaignGoalFilter",
+    "SBCampaignMultiStatusResponse": "CampaignMultiStatusResponse",
+    "SBCampaignMultiStatusSuccess": "CampaignMultiStatusSuccess",
+    "SBCampaignNameFilter": "CampaignNameFilter",
+    "SBCampaignOptimizations": "CampaignOptimizations",
+    "SBCampaignPortfolioIdFilter": "CampaignPortfolioIdFilter",
+    "SBCampaignStateFilter": "CampaignStateFilter",
+    "SBCampaignSuccessResponse": "CampaignSuccessResponse",
+    "SBCampaignUpdate": "CampaignUpdate",
+    "SBCardCreativeElement": "CardCreativeElement",
+    "SBCollectionLandingPage": "CollectionLandingPage",
+    "SBComponentCreative": "ComponentCreative",
+    "SBCreateAdvertisedProducts": "CreateAdvertisedProducts",
+    "SBCreateAdvertisingDealBrandedKeywordTargetDetails": "CreateAdvertisingDealBrandedKeywordTargetDetails",
+    "SBCreateAdvertisingDealPrice": "CreateAdvertisingDealPrice",
+    "SBCreateAudienceBidAdjustment": "CreateAudienceBidAdjustment",
+    "SBCreateAutoCollectionSettings": "CreateAutoCollectionSettings",
+    "SBCreateAutoCreationSettings": "CreateAutoCreationSettings",
+    "SBCreateBidAdjustments": "CreateBidAdjustments",
+    "SBCreateBidSettings": "CreateBidSettings",
+    "SBCreateBrandAlternateId": "CreateBrandAlternateId",
+    "SBCreateBrandGalleryCardCreativeElement": "CreateBrandGalleryCardCreativeElement",
+    "SBCreateBrandGallerySettings": "CreateBrandGallerySettings",
+    "SBCreateBrandedKeywordRecommendationTypeDetails": "CreateBrandedKeywordRecommendationTypeDetails",
+    "SBCreateBudget": "CreateBudget",
+    "SBCreateCampaignOptimizations": "CreateCampaignOptimizations",
+    "SBCreateCardCreativeElement": "CreateCardCreativeElement",
+    "SBCreateCollectionLandingPage": "CreateCollectionLandingPage",
+    "SBCreateComponentCreative": "CreateComponentCreative",
+    "SBCreateFormatProperties": "CreateFormatProperties",
+    "SBCreateGoalSettings": "CreateGoalSettings",
+    "SBCreateImage": "CreateImage",
+    "SBCreateKeywordTarget": "CreateKeywordTarget",
+    "SBCreateLandingPageAsins": "CreateLandingPageAsins",
+    "SBCreateManualCollectionSettings": "CreateManualCollectionSettings",
+    "SBCreateMonetaryBudget": "CreateMonetaryBudget",
+    "SBCreateMonetaryBudgetValue": "CreateMonetaryBudgetValue",
+    "SBCreatePlacementBidAdjustment": "CreatePlacementBidAdjustment",
+    "SBCreateProductCategoryRefinement": "CreateProductCategoryRefinement",
+    "SBCreateProductCategoryRefinementValue": "CreateProductCategoryRefinementValue",
+    "SBCreateProductCategoryTarget": "CreateProductCategoryTarget",
+    "SBCreateProductCollectionLandingPage": "CreateProductCollectionLandingPage",
+    "SBCreateProductCollectionSettings": "CreateProductCollectionSettings",
+    "SBCreateProductTarget": "CreateProductTarget",
+    "SBCreateProductValue": "CreateProductValue",
+    "SBCreateProductVideoSettings": "CreateProductVideoSettings",
+    "SBCreatePromptExtension": "CreatePromptExtension",
+    "SBCreateSharedCollectionSettings": "CreateSharedCollectionSettings",
+    "SBCreateStoreSpotlightLandingPage": "CreateStoreSpotlightLandingPage",
+    "SBCreateStoreSpotlightSettings": "CreateStoreSpotlightSettings",
+    "SBCreateTag": "CreateTag",
+    "SBCreateTargetBid": "CreateTargetBid",
+    "SBCreateTargetDetails": "CreateTargetDetails",
+    "SBCreateThemeTarget": "CreateThemeTarget",
+    "SBCreateVideo": "CreateVideo",
+    "SBCreateVideoLandingPage": "CreateVideoLandingPage",
+    "SBCreativeStatus": "CreativeStatus",
+    "SBFormatProperties": "FormatProperties",
+    "SBGoalSettings": "GoalSettings",
+    "SBImage": "Image",
+    "SBKeywordReservationValidation": "KeywordReservationValidation",
+    "SBKeywordReservationValidationCreate": "KeywordReservationValidationCreate",
+    "SBKeywordReservationValidationMultiStatusResponse": "KeywordReservationValidationMultiStatusResponse",
+    "SBKeywordReservationValidationMultiStatusSuccess": "KeywordReservationValidationMultiStatusSuccess",
+    "SBKeywordTarget": "KeywordTarget",
+    "SBKeywordsPricing": "KeywordsPricing",
+    "SBLandingPageAsins": "LandingPageAsins",
+    "SBManualCollectionSettings": "ManualCollectionSettings",
+    "SBMonetaryBudget": "MonetaryBudget",
+    "SBMonetaryBudgetValue": "MonetaryBudgetValue",
+    "SBPlacementBidAdjustment": "PlacementBidAdjustment",
+    "SBProductCategoryRefinement": "ProductCategoryRefinement",
+    "SBProductCategoryRefinementValue": "ProductCategoryRefinementValue",
+    "SBProductCategoryTarget": "ProductCategoryTarget",
+    "SBProductCollectionLandingPage": "ProductCollectionLandingPage",
+    "SBProductCollectionSettings": "ProductCollectionSettings",
+    "SBProductTarget": "ProductTarget",
+    "SBProductValue": "ProductValue",
+    "SBProductVideoSettings": "ProductVideoSettings",
+    "SBPromptExtension": "PromptExtension",
+    "SBRecommendation": "Recommendation",
+    "SBRecommendationCreate": "RecommendationCreate",
+    "SBRecommendationMultiStatusResponse": "RecommendationMultiStatusResponse",
+    "SBRecommendationMultiStatusSuccess": "RecommendationMultiStatusSuccess",
+    "SBRecommendationType": "RecommendationType",
+    "SBRecommendationTypeSuccessResponse": "RecommendationTypeSuccessResponse",
+    "SBRecommendedObject": "RecommendedObject",
+    "SBRejectedKeyword": "RejectedKeyword",
+    "SBReservedTargetPricing": "ReservedTargetPricing",
+    "SBReservedTargetPricingCreate": "ReservedTargetPricingCreate",
+    "SBReservedTargetPricingMultiStatusResponse": "ReservedTargetPricingMultiStatusResponse",
+    "SBReservedTargetPricingMultiStatusSuccess": "ReservedTargetPricingMultiStatusSuccess",
+    "SBSharedCollectionSettings": "SharedCollectionSettings",
+    "SBShopperSegmentBidAdjustment": "ShopperSegmentBidAdjustment",
+    "SBStatus": "Status",
+    "SBStoreSpotlightLandingPage": "StoreSpotlightLandingPage",
+    "SBStoreSpotlightSettings": "StoreSpotlightSettings",
+    "SBTag": "Tag",
+    "SBTarget": "Target",
+    "SBTargetAdGroupIdFilter": "TargetAdGroupIdFilter",
+    "SBTargetAdProductFilter": "TargetAdProductFilter",
+    "SBTargetBid": "TargetBid",
+    "SBTargetCampaignIdFilter": "TargetCampaignIdFilter",
+    "SBTargetCreate": "TargetCreate",
+    "SBTargetDetails": "TargetDetails",
+    "SBTargetKeywordFilter": "TargetKeywordFilter",
+    "SBTargetLanguageLocaleFilter": "TargetLanguageLocaleFilter",
+    "SBTargetMatchTypeFilter": "TargetMatchTypeFilter",
+    "SBTargetMultiStatusResponse": "TargetMultiStatusResponse",
+    "SBTargetMultiStatusSuccess": "TargetMultiStatusSuccess",
+    "SBTargetNegativeFilter": "TargetNegativeFilter",
+    "SBTargetStateFilter": "TargetStateFilter",
+    "SBTargetSuccessResponse": "TargetSuccessResponse",
+    "SBTargetTargetIdFilter": "TargetTargetIdFilter",
+    "SBTargetTargetTypeFilter": "TargetTargetTypeFilter",
+    "SBTargetUpdate": "TargetUpdate",
+    "SBThemeTarget": "ThemeTarget",
+    "SBUpdateAdvertisingDealPrice": "UpdateAdvertisingDealPrice",
+    "SBUpdateAutoCollectionSettings": "UpdateAutoCollectionSettings",
+    "SBUpdateBidAdjustments": "UpdateBidAdjustments",
+    "SBUpdateBidSettings": "UpdateBidSettings",
+    "SBUpdateBrandGallerySettings": "UpdateBrandGallerySettings",
+    "SBUpdateCampaignOptimizations": "UpdateCampaignOptimizations",
+    "SBUpdateCollectionLandingPage": "UpdateCollectionLandingPage",
+    "SBUpdateComponentCreative": "UpdateComponentCreative",
+    "SBUpdateImage": "UpdateImage",
+    "SBUpdateLandingPageAsins": "UpdateLandingPageAsins",
+    "SBUpdateManualCollectionSettings": "UpdateManualCollectionSettings",
+    "SBUpdateProductCollectionLandingPage": "UpdateProductCollectionLandingPage",
+    "SBUpdateProductCollectionSettings": "UpdateProductCollectionSettings",
+    "SBUpdateProductVideoSettings": "UpdateProductVideoSettings",
+    "SBUpdateSharedCollectionSettings": "UpdateSharedCollectionSettings",
+    "SBUpdateStoreSpotlightLandingPage": "UpdateStoreSpotlightLandingPage",
+    "SBUpdateStoreSpotlightSettings": "UpdateStoreSpotlightSettings",
+    "SBUpdateTargetBid": "UpdateTargetBid",
+    "SBUpdateVideoLandingPage": "UpdateVideoLandingPage",
+    "SBVideo": "Video",
+    "SBVideoLandingPage": "VideoLandingPage",
+    "ErrorsIndex": "IndexedErrors"
+  },
+  "corrections": {
+    "paths": {
+      "/adsApi/v1/create/adExtensions": {
+        "x-place": "/adExtensions"
+      },
+      "/adsApi/v1/create/adGroups": {
+        "x-place": "/adGroups"
+      },
+      "/adsApi/v1/create/ads": {
+        "x-place": "/ads"
+      },
+      "/adsApi/v1/create/advertisingDealTargets/sb": {
+        "x-place": "/advertisingDealTargets"
+      },
+      "/adsApi/v1/create/advertisingDeals/sb": {
+        "x-place": "/advertisingDeals"
+      },
+      "/adsApi/v1/create/brandedKeywordsPricings/sb": {
+        "x-place": "/brandedKeywordsPricings"
+      },
+      "/adsApi/v1/create/campaigns": {
+        "x-place": "/campaigns"
+      },
+      "/adsApi/v1/create/keywordReservationValidations/sb": {
+        "x-place": "/keywordReservationValidations"
+      },
+      "/adsApi/v1/create/recommendations/sb": {
+        "x-place": "/recommendations"
+      },
+      "/adsApi/v1/create/reservedTargetPricings/sb": {
+        "x-place": "/reservedTargetPricings"
+      },
+      "/adsApi/v1/create/targets": {
+        "x-place": "/targets"
+      },
+      "/adsApi/v1/delete/adGroups": {
+        "x-place": "/adGroups"
+      },
+      "/adsApi/v1/delete/ads": {
+        "x-place": "/ads"
+      },
+      "/adsApi/v1/delete/advertisingDealTargets/sb": {
+        "x-place": "/advertisingDealTargets"
+      },
+      "/adsApi/v1/delete/advertisingDeals/sb": {
+        "x-place": "/advertisingDeals"
+      },
+      "/adsApi/v1/delete/campaigns": {
+        "x-place": "/campaigns"
+      },
+      "/adsApi/v1/delete/targets": {
+        "x-place": "/targets"
+      },
+      "/adsApi/v1/query/adExtensions": {
+        "x-place": "/adExtensions"
+      },
+      "/adsApi/v1/query/adGroups": {
+        "x-place": "/adGroups"
+      },
+      "/adsApi/v1/query/ads": {
+        "x-place": "/ads"
+      },
+      "/adsApi/v1/query/advertisingDealTargets/sb": {
+        "x-place": "/advertisingDealTargets"
+      },
+      "/adsApi/v1/query/advertisingDeals/sb": {
+        "x-place": "/advertisingDeals"
+      },
+      "/adsApi/v1/query/campaigns": {
+        "x-place": "/campaigns"
+      },
+      "/adsApi/v1/query/recommendationTypes/sb": {
+        "x-place": "/recommendationTypes"
+      },
+      "/adsApi/v1/query/targets": {
+        "x-place": "/targets"
+      },
+      "/adsApi/v1/update/adExtensions": {
+        "x-place": "/adExtensions"
+      },
+      "/adsApi/v1/update/adGroups": {
+        "x-place": "/adGroups"
+      },
+      "/adsApi/v1/update/ads": {
+        "x-place": "/ads"
+      },
+      "/adsApi/v1/update/advertisingDeals/sb": {
+        "x-place": "/advertisingDeals"
+      },
+      "/adsApi/v1/update/campaigns": {
+        "x-place": "/campaigns"
+      },
+      "/adsApi/v1/update/targets": {
+        "x-place": "/targets"
+      }
+    }
+  }
+}

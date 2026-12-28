@@ -1,0 +1,15 @@
+import Coder_Macros
+public import JSON
+public import JSON_Macros
+
+extension Amazon.Ads.DSP {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct LocationTarget: Hashable, Sendable, JSON.Coded {
+        @Named("locationId")
+        public var locationId: String
+
+        public init(locationId: String) {
+            self.locationId = locationId
+        }
+    }
+}

@@ -1,0 +1,47 @@
+import Coder_Macros
+public import JSON
+public import JSON_Macros
+
+extension Amazon.Ads.Sponsored.Brands {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct BidSettings: Hashable, Sendable, JSON.Coded {
+        @Named("bidAdjustments")
+        public var bidAdjustments: Amazon.Ads.Sponsored.Brands.BidAdjustments?
+        @Named("bidStrategy")
+        public var bidStrategy: Amazon.Ads.Sponsored.Brands.BidSettings.BidStrategy?
+
+        public init(bidAdjustments: Amazon.Ads.Sponsored.Brands.BidAdjustments? = nil, bidStrategy: Amazon.Ads.Sponsored.Brands.BidSettings.BidStrategy? = nil) {
+            self.bidAdjustments = bidAdjustments
+            self.bidStrategy = bidStrategy
+        }
+    }
+}
+
+extension Amazon.Ads.Sponsored.Brands.BidSettings.BidStrategy {
+    public init(rawValue: String) {
+        self =
+            switch rawValue {
+            case "MANUAL": .manual
+            case "SALES_UP_AND_DOWN": .salesUpAndDown
+            default: .other(rawValue)
+            }
+    }
+
+    public var rawValue: String { description }
+
+    public var description: String {
+        switch self {
+        case .manual: "MANUAL"
+        case .salesUpAndDown: "SALES_UP_AND_DOWN"
+        case .other(let value): value
+        }
+    }
+}
+
+extension Amazon.Ads.Sponsored.Brands.BidSettings {
+    public enum BidStrategy: Hashable, Sendable, JSON.Coded, RawRepresentable, CustomStringConvertible {
+        case manual
+        case salesUpAndDown
+        case other(String)
+    }
+}

@@ -1,0 +1,1 @@
+@_exported public import Amazon_Ads_Sponsored_Products_Global_Types

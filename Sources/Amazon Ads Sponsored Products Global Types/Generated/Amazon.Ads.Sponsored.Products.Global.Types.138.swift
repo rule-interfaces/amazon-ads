@@ -1,0 +1,106 @@
+import Coder_Macros
+public import JSON
+public import JSON_Macros
+
+extension Amazon.Ads.Sponsored.Products.Global {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct CreateProductCategoryRefinementMarketplaceSetting: Hashable, Sendable, JSON.Coded {
+        public var marketplace: Amazon.Ads.Sponsored.Products.Global.CreateProductCategoryRefinementMarketplaceSetting.Marketplace
+        @Named("productCategoryRefinement")
+        public var productCategoryRefinement: Amazon.Ads.Sponsored.Products.Global.CreateProductCategoryRefinement
+
+        public init(
+            marketplace: Amazon.Ads.Sponsored.Products.Global.CreateProductCategoryRefinementMarketplaceSetting.Marketplace,
+            productCategoryRefinement: Amazon.Ads.Sponsored.Products.Global.CreateProductCategoryRefinement
+        ) {
+            self.marketplace = marketplace
+            self.productCategoryRefinement = productCategoryRefinement
+        }
+    }
+}
+
+extension Amazon.Ads.Sponsored.Products.Global.CreateProductCategoryRefinementMarketplaceSetting.Marketplace {
+    public init(rawValue: String) {
+        self =
+            switch rawValue {
+            case "AE": .ae
+            case "AU": .au
+            case "BE": .be
+            case "BR": .br
+            case "CA": .ca
+            case "DE": .de
+            case "EG": .eg
+            case "ES": .es
+            case "FR": .fr
+            case "GB": .gb
+            case "IN": .`in`
+            case "IT": .it
+            case "JP": .jp
+            case "MX": .mx
+            case "NL": .nl
+            case "PL": .pl
+            case "SA": .sa
+            case "SE": .se
+            case "SG": .sg
+            case "TR": .tr
+            case "US": .us
+            default: .other(rawValue)
+            }
+    }
+
+    public var rawValue: String { description }
+
+    public var description: String {
+        switch self {
+        case .ae: "AE"
+        case .au: "AU"
+        case .be: "BE"
+        case .br: "BR"
+        case .ca: "CA"
+        case .de: "DE"
+        case .eg: "EG"
+        case .es: "ES"
+        case .fr: "FR"
+        case .gb: "GB"
+        case .`in`: "IN"
+        case .it: "IT"
+        case .jp: "JP"
+        case .mx: "MX"
+        case .nl: "NL"
+        case .pl: "PL"
+        case .sa: "SA"
+        case .se: "SE"
+        case .sg: "SG"
+        case .tr: "TR"
+        case .us: "US"
+        case .other(let value): value
+        }
+    }
+}
+
+extension Amazon.Ads.Sponsored.Products.Global.CreateProductCategoryRefinementMarketplaceSetting {
+    public enum Marketplace: Hashable, Sendable, JSON.Coded, RawRepresentable, CustomStringConvertible {
+        case ae
+        case au
+        case be
+        case br
+        case ca
+        case de
+        case eg
+        case es
+        case fr
+        case gb
+        case `in`
+        case it
+        case jp
+        case mx
+        case nl
+        case pl
+        case sa
+        case se
+        case sg
+        case tr
+        case us
+        case other(String)
+    }
+}

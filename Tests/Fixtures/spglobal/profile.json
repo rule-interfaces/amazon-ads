@@ -1,0 +1,254 @@
+{
+  "namespace": "Amazon.Ads.Sponsored.Products.Global",
+  "module": "Amazon Ads Sponsored Products Global",
+  "outer": "Amazon Ads",
+  "omitted": [
+    "Amazon-Ads-ClientId"
+  ],
+  "operations": {
+    "POST /adsApi/v1/create/adExtensions": "create",
+    "POST /adsApi/v1/create/adGroups": "create",
+    "POST /adsApi/v1/create/ads": "create",
+    "POST /adsApi/v1/create/campaigns": "create",
+    "POST /adsApi/v1/create/targets": "create",
+    "POST /adsApi/v1/delete/adGroups": "delete",
+    "POST /adsApi/v1/delete/ads": "delete",
+    "POST /adsApi/v1/delete/campaigns": "delete",
+    "POST /adsApi/v1/delete/targets": "delete",
+    "POST /adsApi/v1/query/adExtensions": "query",
+    "POST /adsApi/v1/query/adGroups": "query",
+    "POST /adsApi/v1/query/ads": "query",
+    "POST /adsApi/v1/query/campaigns": "query",
+    "POST /adsApi/v1/query/targets": "query",
+    "POST /adsApi/v1/update/adExtensions": "update",
+    "POST /adsApi/v1/update/adGroups": "update",
+    "POST /adsApi/v1/update/ads": "update",
+    "POST /adsApi/v1/update/campaigns": "update",
+    "POST /adsApi/v1/update/targets": "update"
+  },
+  "properties": {
+    "Amazon-Ads-AccountId": "account"
+  },
+  "types": {
+    "SPGlobalAd": "Ad",
+    "SPGlobalAdAdGroupIdFilter": "AdAdGroupIdFilter",
+    "SPGlobalAdAdIdFilter": "AdAdIdFilter",
+    "SPGlobalAdAdProductFilter": "AdAdProductFilter",
+    "SPGlobalAdCreate": "AdCreate",
+    "SPGlobalAdExtension": "AdExtension",
+    "SPGlobalAdExtensionAdExtensionIdFilter": "AdExtensionAdExtensionIdFilter",
+    "SPGlobalAdExtensionAdExtensionStatusFilter": "AdExtensionAdExtensionStatusFilter",
+    "SPGlobalAdExtensionAdExtensionTypeFilter": "AdExtensionAdExtensionTypeFilter",
+    "SPGlobalAdExtensionAdGroupIdFilter": "AdExtensionAdGroupIdFilter",
+    "SPGlobalAdExtensionAdIdFilter": "AdExtensionAdIdFilter",
+    "SPGlobalAdExtensionAdProductFilter": "AdExtensionAdProductFilter",
+    "SPGlobalAdExtensionCreate": "AdExtensionCreate",
+    "SPGlobalAdExtensionMultiStatusResponseWithPartialErrors": "AdExtensionMultiStatusResponseWithPartialErrors",
+    "SPGlobalAdExtensionMultiStatusSuccess": "AdExtensionMultiStatusSuccess",
+    "SPGlobalAdExtensionPartialIndex": "AdExtensionPartialIndex",
+    "SPGlobalAdExtensionStateFilter": "AdExtensionStateFilter",
+    "SPGlobalAdExtensionSuccessResponse": "AdExtensionSuccessResponse",
+    "SPGlobalAdExtensionUpdate": "AdExtensionUpdate",
+    "SPGlobalAdGroup": "AdGroup",
+    "SPGlobalAdGroupAdProductFilter": "AdGroupAdProductFilter",
+    "SPGlobalAdGroupBid": "AdGroupBid",
+    "SPGlobalAdGroupBidMarketplaceSetting": "AdGroupBidMarketplaceSetting",
+    "SPGlobalAdGroupCampaignIdFilter": "AdGroupCampaignIdFilter",
+    "SPGlobalAdGroupCreate": "AdGroupCreate",
+    "SPGlobalAdGroupMarketplaceScopeFilter": "AdGroupMarketplaceScopeFilter",
+    "SPGlobalAdGroupMultiStatusResponseWithPartialErrors": "AdGroupMultiStatusResponseWithPartialErrors",
+    "SPGlobalAdGroupMultiStatusSuccess": "AdGroupMultiStatusSuccess",
+    "SPGlobalAdGroupNameFilter": "AdGroupNameFilter",
+    "SPGlobalAdGroupPartialIndex": "AdGroupPartialIndex",
+    "SPGlobalAdGroupStateFilter": "AdGroupStateFilter",
+    "SPGlobalAdGroupSuccessResponse": "AdGroupSuccessResponse",
+    "SPGlobalAdGroupUpdate": "AdGroupUpdate",
+    "SPGlobalAdMarketplaceScopeFilter": "AdMarketplaceScopeFilter",
+    "SPGlobalAdMultiStatusResponseWithPartialErrors": "AdMultiStatusResponseWithPartialErrors",
+    "SPGlobalAdMultiStatusSuccess": "AdMultiStatusSuccess",
+    "SPGlobalAdPartialIndex": "AdPartialIndex",
+    "SPGlobalAdSettings": "AdSettings",
+    "SPGlobalAdStateFilter": "AdStateFilter",
+    "SPGlobalAdSuccessResponse": "AdSuccessResponse",
+    "SPGlobalAdUpdate": "AdUpdate",
+    "SPGlobalAdvertisedProductMarketplaceSetting": "AdvertisedProductMarketplaceSetting",
+    "SPGlobalAdvertisedProducts": "AdvertisedProducts",
+    "SPGlobalAutoCreationSettings": "AutoCreationSettings",
+    "SPGlobalBidAdjustments": "BidAdjustments",
+    "SPGlobalBidSettings": "BidSettings",
+    "SPGlobalBudget": "Budget",
+    "SPGlobalCampaign": "Campaign",
+    "SPGlobalCampaignAdProductFilter": "CampaignAdProductFilter",
+    "SPGlobalCampaignCampaignIdFilter": "CampaignCampaignIdFilter",
+    "SPGlobalCampaignCreate": "CampaignCreate",
+    "SPGlobalCampaignMarketplaceScopeFilter": "CampaignMarketplaceScopeFilter",
+    "SPGlobalCampaignMultiStatusResponseWithPartialErrors": "CampaignMultiStatusResponseWithPartialErrors",
+    "SPGlobalCampaignMultiStatusSuccess": "CampaignMultiStatusSuccess",
+    "SPGlobalCampaignNameFilter": "CampaignNameFilter",
+    "SPGlobalCampaignOptimizations": "CampaignOptimizations",
+    "SPGlobalCampaignPartialIndex": "CampaignPartialIndex",
+    "SPGlobalCampaignPortfolioIdFilter": "CampaignPortfolioIdFilter",
+    "SPGlobalCampaignStateFilter": "CampaignStateFilter",
+    "SPGlobalCampaignSuccessResponse": "CampaignSuccessResponse",
+    "SPGlobalCampaignUpdate": "CampaignUpdate",
+    "SPGlobalCreateAdGroupBid": "CreateAdGroupBid",
+    "SPGlobalCreateAdGroupBidMarketplaceSetting": "CreateAdGroupBidMarketplaceSetting",
+    "SPGlobalCreateAdSettings": "CreateAdSettings",
+    "SPGlobalCreateAdvertisedProductMarketplaceSetting": "CreateAdvertisedProductMarketplaceSetting",
+    "SPGlobalCreateAdvertisedProducts": "CreateAdvertisedProducts",
+    "SPGlobalCreateAutoCreationSettings": "CreateAutoCreationSettings",
+    "SPGlobalCreateBidAdjustments": "CreateBidAdjustments",
+    "SPGlobalCreateBidSettings": "CreateBidSettings",
+    "SPGlobalCreateBudget": "CreateBudget",
+    "SPGlobalCreateCampaignOptimizations": "CreateCampaignOptimizations",
+    "SPGlobalCreateGlobalStoreSettings": "CreateGlobalStoreSettings",
+    "SPGlobalCreateKeywordTarget": "CreateKeywordTarget",
+    "SPGlobalCreateMarketplaceAdConfigurations": "CreateMarketplaceAdConfigurations",
+    "SPGlobalCreateMarketplaceAdFieldOverrides": "CreateMarketplaceAdFieldOverrides",
+    "SPGlobalCreateMarketplaceAdGroupConfigurations": "CreateMarketplaceAdGroupConfigurations",
+    "SPGlobalCreateMarketplaceAdGroupFieldOverrides": "CreateMarketplaceAdGroupFieldOverrides",
+    "SPGlobalCreateMarketplaceCampaignConfigurations": "CreateMarketplaceCampaignConfigurations",
+    "SPGlobalCreateMarketplaceCampaignFieldOverrides": "CreateMarketplaceCampaignFieldOverrides",
+    "SPGlobalCreateMarketplaceTargetConfigurations": "CreateMarketplaceTargetConfigurations",
+    "SPGlobalCreateMarketplaceTargetFieldOverrides": "CreateMarketplaceTargetFieldOverrides",
+    "SPGlobalCreateMonetaryBudget": "CreateMonetaryBudget",
+    "SPGlobalCreateMonetaryBudgetMarketplaceSetting": "CreateMonetaryBudgetMarketplaceSetting",
+    "SPGlobalCreateMonetaryBudgetValue": "CreateMonetaryBudgetValue",
+    "SPGlobalCreateOverridableTargets": "CreateOverridableTargets",
+    "SPGlobalCreatePlacementBidAdjustment": "CreatePlacementBidAdjustment",
+    "SPGlobalCreateProductCategoryRefinement": "CreateProductCategoryRefinement",
+    "SPGlobalCreateProductCategoryRefinementMarketplaceSetting": "CreateProductCategoryRefinementMarketplaceSetting",
+    "SPGlobalCreateProductCategoryRefinementValue": "CreateProductCategoryRefinementValue",
+    "SPGlobalCreateProductCategoryTarget": "CreateProductCategoryTarget",
+    "SPGlobalCreateProductCreative": "CreateProductCreative",
+    "SPGlobalCreateProductCreativeSettings": "CreateProductCreativeSettings",
+    "SPGlobalCreateProductGenreRefinement": "CreateProductGenreRefinement",
+    "SPGlobalCreateProductMarketplaceSetting": "CreateProductMarketplaceSetting",
+    "SPGlobalCreateProductTarget": "CreateProductTarget",
+    "SPGlobalCreateProductValue": "CreateProductValue",
+    "SPGlobalCreatePromptExtension": "CreatePromptExtension",
+    "SPGlobalCreateTag": "CreateTag",
+    "SPGlobalCreateTargetBid": "CreateTargetBid",
+    "SPGlobalCreateTargetBidMarketplaceSetting": "CreateTargetBidMarketplaceSetting",
+    "SPGlobalCreateTargetDetails": "CreateTargetDetails",
+    "SPGlobalCreateThemeTarget": "CreateThemeTarget",
+    "SPGlobalGlobalStoreSettings": "GlobalStoreSettings",
+    "SPGlobalKeywordTarget": "KeywordTarget",
+    "SPGlobalMarketplaceAdConfigurations": "MarketplaceAdConfigurations",
+    "SPGlobalMarketplaceAdFieldOverrides": "MarketplaceAdFieldOverrides",
+    "SPGlobalMarketplaceAdGroupConfigurations": "MarketplaceAdGroupConfigurations",
+    "SPGlobalMarketplaceAdGroupFieldOverrides": "MarketplaceAdGroupFieldOverrides",
+    "SPGlobalMarketplaceCampaignConfigurations": "MarketplaceCampaignConfigurations",
+    "SPGlobalMarketplaceCampaignFieldOverrides": "MarketplaceCampaignFieldOverrides",
+    "SPGlobalMarketplaceTargetConfigurations": "MarketplaceTargetConfigurations",
+    "SPGlobalMarketplaceTargetFieldOverrides": "MarketplaceTargetFieldOverrides",
+    "SPGlobalMonetaryBudget": "MonetaryBudget",
+    "SPGlobalMonetaryBudgetMarketplaceSetting": "MonetaryBudgetMarketplaceSetting",
+    "SPGlobalMonetaryBudgetValue": "MonetaryBudgetValue",
+    "SPGlobalOverridableTargets": "OverridableTargets",
+    "SPGlobalPlacementBidAdjustment": "PlacementBidAdjustment",
+    "SPGlobalProductCategoryRefinement": "ProductCategoryRefinement",
+    "SPGlobalProductCategoryRefinementMarketplaceSetting": "ProductCategoryRefinementMarketplaceSetting",
+    "SPGlobalProductCategoryRefinementValue": "ProductCategoryRefinementValue",
+    "SPGlobalProductCategoryTarget": "ProductCategoryTarget",
+    "SPGlobalProductCreative": "ProductCreative",
+    "SPGlobalProductCreativeSettings": "ProductCreativeSettings",
+    "SPGlobalProductGenreRefinement": "ProductGenreRefinement",
+    "SPGlobalProductMarketplaceSetting": "ProductMarketplaceSetting",
+    "SPGlobalProductTarget": "ProductTarget",
+    "SPGlobalProductValue": "ProductValue",
+    "SPGlobalPromptExtension": "PromptExtension",
+    "SPGlobalStatus": "Status",
+    "SPGlobalStatusMarketplaceSetting": "StatusMarketplaceSetting",
+    "SPGlobalTag": "Tag",
+    "SPGlobalTarget": "Target",
+    "SPGlobalTargetAdGroupIdFilter": "TargetAdGroupIdFilter",
+    "SPGlobalTargetAdProductFilter": "TargetAdProductFilter",
+    "SPGlobalTargetBid": "TargetBid",
+    "SPGlobalTargetBidMarketplaceSetting": "TargetBidMarketplaceSetting",
+    "SPGlobalTargetCampaignIdFilter": "TargetCampaignIdFilter",
+    "SPGlobalTargetCreate": "TargetCreate",
+    "SPGlobalTargetDetails": "TargetDetails",
+    "SPGlobalTargetMarketplaceScopeFilter": "TargetMarketplaceScopeFilter",
+    "SPGlobalTargetMatchTypeFilter": "TargetMatchTypeFilter",
+    "SPGlobalTargetMultiStatusResponseWithPartialErrors": "TargetMultiStatusResponseWithPartialErrors",
+    "SPGlobalTargetMultiStatusSuccess": "TargetMultiStatusSuccess",
+    "SPGlobalTargetNegativeFilter": "TargetNegativeFilter",
+    "SPGlobalTargetPartialIndex": "TargetPartialIndex",
+    "SPGlobalTargetProductIdFilter": "TargetProductIdFilter",
+    "SPGlobalTargetStateFilter": "TargetStateFilter",
+    "SPGlobalTargetSuccessResponse": "TargetSuccessResponse",
+    "SPGlobalTargetTargetIdFilter": "TargetTargetIdFilter",
+    "SPGlobalTargetTargetTypeFilter": "TargetTargetTypeFilter",
+    "SPGlobalTargetUpdate": "TargetUpdate",
+    "SPGlobalThemeTarget": "ThemeTarget",
+    "SPGlobalUpdateAdGroupBid": "UpdateAdGroupBid",
+    "SPGlobalUpdateAdSettings": "UpdateAdSettings",
+    "SPGlobalUpdateBidAdjustments": "UpdateBidAdjustments",
+    "SPGlobalUpdateBidSettings": "UpdateBidSettings",
+    "SPGlobalUpdateCampaignOptimizations": "UpdateCampaignOptimizations",
+    "SPGlobalUpdateTargetBid": "UpdateTargetBid",
+    "ErrorsIndex": "IndexedErrors"
+  },
+  "corrections": {
+    "paths": {
+      "/adsApi/v1/create/adExtensions": {
+        "x-place": "/adExtensions"
+      },
+      "/adsApi/v1/create/adGroups": {
+        "x-place": "/adGroups"
+      },
+      "/adsApi/v1/create/ads": {
+        "x-place": "/ads"
+      },
+      "/adsApi/v1/create/campaigns": {
+        "x-place": "/campaigns"
+      },
+      "/adsApi/v1/create/targets": {
+        "x-place": "/targets"
+      },
+      "/adsApi/v1/delete/adGroups": {
+        "x-place": "/adGroups"
+      },
+      "/adsApi/v1/delete/ads": {
+        "x-place": "/ads"
+      },
+      "/adsApi/v1/delete/campaigns": {
+        "x-place": "/campaigns"
+      },
+      "/adsApi/v1/delete/targets": {
+        "x-place": "/targets"
+      },
+      "/adsApi/v1/query/adExtensions": {
+        "x-place": "/adExtensions"
+      },
+      "/adsApi/v1/query/adGroups": {
+        "x-place": "/adGroups"
+      },
+      "/adsApi/v1/query/ads": {
+        "x-place": "/ads"
+      },
+      "/adsApi/v1/query/campaigns": {
+        "x-place": "/campaigns"
+      },
+      "/adsApi/v1/query/targets": {
+        "x-place": "/targets"
+      },
+      "/adsApi/v1/update/adExtensions": {
+        "x-place": "/adExtensions"
+      },
+      "/adsApi/v1/update/adGroups": {
+        "x-place": "/adGroups"
+      },
+      "/adsApi/v1/update/ads": {
+        "x-place": "/ads"
+      },
+      "/adsApi/v1/update/campaigns": {
+        "x-place": "/campaigns"
+      },
+      "/adsApi/v1/update/targets": {
+        "x-place": "/targets"
+      }
+    }
+  }
+}
