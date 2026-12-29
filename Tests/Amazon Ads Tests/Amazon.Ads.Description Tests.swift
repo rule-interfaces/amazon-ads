@@ -9,9 +9,10 @@
             ("sp", "Sponsored Products"), ("sb", "Sponsored Brands"), ("spglobal", "Sponsored Products Global"), ("dsp", "DSP"),
         ])
         func `every operation of a description is in the module of its own product`(file: String, product: String) async throws {
+            let root = String(#filePath.dropLast("Tests/Amazon Ads Tests/Amazon.Ads.Description Tests.swift".count))
             var coverage = OpenAPI.Generator.Command.Coverage(
-                places: .init(description: "Tests/Fixtures/unified-api-\(file).json", profile: "Tests/Fixtures/\(file)/profile.json"),
-                sources: "Sources/Amazon Ads \(product)"
+                places: .init(description: "\(root)Tests/Fixtures/unified-api-\(file).json", profile: "\(root)Tests/Fixtures/\(file)/profile.json"),
+                sources: "\(root)Sources/Amazon Ads \(product)"
             )
             try await coverage.run()
         }
