@@ -60,6 +60,18 @@
         }
 
         @Test
+        func `a call that does not reach Amazon is unreachable, and an answer that is not the call's is unreadable`() async throws {
+            let silent = HTTP.Client { _ throws(HTTP.Client.Error) in throw .unreachable }
+            let garbled = HTTP.Client.answered { _ in .init(status: .ok, content: "<html>".utf8.map(Byte.init(bitPattern:))) }
+
+            for (network, failure) in [(silent, Amazon.Ads.Failure.unreachable), (garbled, .unreadable)] {
+                let ads = Amazon.Ads.Sponsored.Products.Path(Amazon.Ads.Sponsored.Products.API(over: network))
+
+                await #expect(throws: failure) { _ = try await ads.ads.delete(.init(), .init(adIds: ["1"])) }
+            }
+        }
+
+        @Test
         func `a token kept in a store signs the calls in`() async throws {
             let desk = Desk()
             let login = try Self.login(in: .europe)
