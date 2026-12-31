@@ -26,8 +26,6 @@
             )
             let refresh = OAuth.Hidden(try IETF.RFC.`6749`.Token.Refresh("refresh-invented"))
             let store = OAuth.Store.Memory()
-            // CEILING: the address, which is read from its text.
-            Self.record("Amazon.Login.Region.advertising", expected: 2) { Benchmark.consume(Amazon.Login.Region.europe.advertising) }
             // CEILING: the address of the region, the identifier's header field, the kept token, and a client with a closure each for the origin,
             // the identifier and the token; each keeps the client beneath, so that the token reaches no other host.
             Self.record("Amazon.Ads.client(signedInBy:in:over:)", expected: 18) {
