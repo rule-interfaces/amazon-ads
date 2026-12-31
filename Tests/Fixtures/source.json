@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/amzn/ads-advanced-tools-docs/main/unified-campaign-management-migration-skills/api-specs/unified-api-sp.json",
+    "file": "Tests/Fixtures/unified-api-sp.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/ads-advanced-tools-docs/main/unified-campaign-management-migration-skills/api-specs/unified-api-sb.json",
+    "file": "Tests/Fixtures/unified-api-sb.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/ads-advanced-tools-docs/main/unified-campaign-management-migration-skills/api-specs/unified-api-spglobal.json",
+    "file": "Tests/Fixtures/unified-api-spglobal.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/ads-advanced-tools-docs/main/unified-campaign-management-migration-skills/api-specs/unified-api-dsp.json",
+    "file": "Tests/Fixtures/unified-api-dsp.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/amzn/ads-advanced-tools-docs/main/unified-campaign-management-migration-skills/LICENSE",
+    "file": "Tests/Fixtures/LICENSE",
+    "unchanged": true
+  }
+]
