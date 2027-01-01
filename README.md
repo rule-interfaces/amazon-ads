@@ -274,7 +274,7 @@ The token comes from [amazon-login](https://github.com/rule-interfaces/amazon-lo
 ```swift
 let client = try Amazon.Ads.client(signedInBy: login, refreshing: refresh, over: network)
 let ads = Amazon.Ads.Sponsored.Products.Path(Amazon.Ads.Sponsored.Products.API(over: client))
-let page = try await ads.campaigns.query(.init(profile: profile), .init(adProductFilter: .init(include: ["SPONSORED_PRODUCTS"])))
+let page = try await ads.campaigns.query(adProductFilter: .init(include: ["SPONSORED_PRODUCTS"]), profile: profile)
 ```
 
 A call that writes answers for each item apart: `success` and `error` can both hold some, each with the `index` of its item, and nothing is thrown for the ones that failed.

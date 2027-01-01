@@ -29,12 +29,12 @@
                 Benchmark.consume(AmazonAdsSponsoredProductsGlobalContracts.API.Campaigns.Request.Create(campaigns: campaigns))
             }
             Self.record(
-                "Amazon.Ads.Sponsored.Products.Global.Path.Campaigns.create(_:_:)",
+                "Amazon.Ads.Sponsored.Products.Global.Path.Campaigns.create(campaigns:account:)",
                 within: {
                     do throws(Amazon.Ads.Sponsored.Products.Global.Failure) { Benchmark.consume(try await api.campaigns.create(headers, request)) } catch {}
                 },
                 {
-                    do throws(Amazon.Ads.Sponsored.Products.Global.Failure) { Benchmark.consume(try await path.create(headers, request)) } catch {}
+                    do throws(Amazon.Ads.Sponsored.Products.Global.Failure) { Benchmark.consume(try await path.create(campaigns: campaigns, account: "account-invented")) } catch {}
                 }
             )
         }

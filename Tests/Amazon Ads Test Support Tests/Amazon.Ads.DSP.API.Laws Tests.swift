@@ -15,6 +15,6 @@ extension `Amazon.Ads.DSP.API.Laws Tests` {
 
         #expect(try Amazon.Ads.DSP.API.router.request(for: call).target.reference == "/adsApi/v1/delete/targets")
         #expect(try Amazon.Ads.DSP.API.Laws.reads(call))
-        #expect(try await Amazon.Ads.DSP.Path(api).targets.delete(.init(account: "account-invented"), .init(targetIds: ["1"])).success == nil)
+        #expect(try await Amazon.Ads.DSP.Path(api).targets.delete(targetIds: ["1"], account: "account-invented").success == nil)
     }
 }

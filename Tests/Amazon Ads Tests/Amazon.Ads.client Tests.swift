@@ -49,7 +49,7 @@
             )
             let ads = Amazon.Ads.Sponsored.Products.Path(Amazon.Ads.Sponsored.Products.API(over: client))
 
-            _ = try await ads.campaigns.query(.init(profile: "1"), .init(adProductFilter: .init(include: ["SPONSORED_PRODUCTS"])))
+            _ = try await ads.campaigns.query(adProductFilter: .init(include: ["SPONSORED_PRODUCTS"]), profile: "1")
 
             let request = try #require(await desk.asked.first)
             #expect(await desk.asked.count == 1)
@@ -67,7 +67,7 @@
             for (network, failure) in [(silent, Amazon.Ads.Failure.unreachable), (garbled, .unreadable)] {
                 let ads = Amazon.Ads.Sponsored.Products.Path(Amazon.Ads.Sponsored.Products.API(over: network))
 
-                await #expect(throws: failure) { _ = try await ads.ads.delete(.init(), .init(adIds: ["1"])) }
+                await #expect(throws: failure) { _ = try await ads.ads.delete(adIds: ["1"]) }
             }
         }
 
@@ -79,7 +79,7 @@
             let client = try Amazon.Ads.client(signedInBy: login, in: store, over: HTTP.Client.answered { request in await desk.answer(request) })
             let ads = Amazon.Ads.Sponsored.Products.Path(Amazon.Ads.Sponsored.Products.API(over: client))
 
-            _ = try await ads.ads.delete(.init(), .init(adIds: ["1"]))
+            _ = try await ads.ads.delete(adIds: ["1"])
 
             #expect(await desk.asked.first?.headers[.authorization].map(\.text) == ["Bearer access-invented"])
         }

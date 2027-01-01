@@ -105,7 +105,7 @@ extension `Amazon.Ads Tests` {
                 HTTP.Router.Response(status: .init(207), headers: [], content: answer.utf8.map(Byte.init(bitPattern:)))
             })
         )
-        let reply = try await ads.campaigns.delete(.init(), .init(campaignIds: ["1", "2"]))
+        let reply = try await ads.campaigns.delete(campaignIds: ["1", "2"])
         let error = try #require(reply.error?.first)
 
         #expect(reply.success?.isEmpty == true)
