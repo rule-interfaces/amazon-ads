@@ -8,7 +8,7 @@ import IETF_RFC_9110_Additional_Status_Codes
 import JSON
 
 extension Amazon.Ads.Failure {
-    @frozen public struct Refusal: Sendable {
+    @frozen public struct Refusal {
         public init() {}
     }
 }

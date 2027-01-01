@@ -5,7 +5,7 @@ public import JSON_Macros
 
 extension Amazon.Ads.Failure {
     @Coded(nulls: .omitted)
-    @frozen public struct Explanation: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Explanation: JSON.Coded, Hashable {
         public var code: Swift.String?
         public var message: Swift.String?
 
