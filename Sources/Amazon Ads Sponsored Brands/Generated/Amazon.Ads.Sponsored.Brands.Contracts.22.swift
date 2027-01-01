@@ -12,9 +12,13 @@ extension Amazon.Ads.Sponsored.Brands.Path {
 
 extension Amazon.Ads.Sponsored.Brands.Path.KeywordReservationValidations {
     public func create(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.KeywordReservationValidations.Request.CreateHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.KeywordReservationValidations.Request.Create
+        keywordReservationValidations: [Amazon.Ads.Sponsored.Brands.KeywordReservationValidationCreate]? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.KeywordReservationValidationMultiStatusResponse {
-        try await self.contract.keywordReservationValidations.create(headers, request)
+        try await self.contract.keywordReservationValidations.create(
+            AmazonAdsSponsoredBrandsContracts.API.KeywordReservationValidations.Request.CreateHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.KeywordReservationValidations.Request.Create(keywordReservationValidations: keywordReservationValidations)
+        )
     }
 }

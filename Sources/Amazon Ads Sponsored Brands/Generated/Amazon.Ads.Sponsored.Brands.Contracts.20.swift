@@ -12,9 +12,13 @@ extension Amazon.Ads.Sponsored.Brands.Path {
 
 extension Amazon.Ads.Sponsored.Brands.Path.BrandedKeywordsPricings {
     public func create(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.BrandedKeywordsPricings.Request.CreateHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.BrandedKeywordsPricings.Request.Create
+        brandedKeywordsPricings: [Amazon.Ads.Sponsored.Brands.BrandedKeywordsPricingCreate]? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.BrandedKeywordsPricingMultiStatusResponse {
-        try await self.contract.brandedKeywordsPricings.create(headers, request)
+        try await self.contract.brandedKeywordsPricings.create(
+            AmazonAdsSponsoredBrandsContracts.API.BrandedKeywordsPricings.Request.CreateHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.BrandedKeywordsPricings.Request.Create(brandedKeywordsPricings: brandedKeywordsPricings)
+        )
     }
 }

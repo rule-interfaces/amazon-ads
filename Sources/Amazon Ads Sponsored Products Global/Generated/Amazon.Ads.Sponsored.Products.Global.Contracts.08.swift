@@ -12,23 +12,50 @@ extension Amazon.Ads.Sponsored.Products.Global.Path {
 
 extension Amazon.Ads.Sponsored.Products.Global.Path.AdExtensions {
     public func create(
-        _ headers: AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request.CreateHeaders,
-        _ request: AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request.Create
+        adExtensions: [Amazon.Ads.Sponsored.Products.Global.AdExtensionCreate],
+        account: String
     ) async throws(Amazon.Ads.Sponsored.Products.Global.Failure) -> Amazon.Ads.Sponsored.Products.Global.AdExtensionMultiStatusResponseWithPartialErrors {
-        try await self.contract.adExtensions.create(headers, request)
+        try await self.contract.adExtensions.create(
+            AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request.CreateHeaders(account: account),
+            AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request.Create(adExtensions: adExtensions)
+        )
     }
 
     public func query(
-        _ headers: AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request.QueryHeaders,
-        _ request: AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request.Query
+        account: String,
+        adExtensionIdFilter: Amazon.Ads.Sponsored.Products.Global.AdExtensionAdExtensionIdFilter? = nil,
+        adExtensionStatusFilter: Amazon.Ads.Sponsored.Products.Global.AdExtensionAdExtensionStatusFilter? = nil,
+        adExtensionTypeFilter: Amazon.Ads.Sponsored.Products.Global.AdExtensionAdExtensionTypeFilter? = nil,
+        adGroupIdFilter: Amazon.Ads.Sponsored.Products.Global.AdExtensionAdGroupIdFilter? = nil,
+        adIdFilter: Amazon.Ads.Sponsored.Products.Global.AdExtensionAdIdFilter? = nil,
+        adProductFilter: Amazon.Ads.Sponsored.Products.Global.AdExtensionAdProductFilter? = nil,
+        maxResults: Int32? = nil,
+        nextToken: String? = nil,
+        stateFilter: Amazon.Ads.Sponsored.Products.Global.AdExtensionStateFilter? = nil
     ) async throws(Amazon.Ads.Sponsored.Products.Global.Failure) -> Amazon.Ads.Sponsored.Products.Global.AdExtensionSuccessResponse {
-        try await self.contract.adExtensions.query(headers, request)
+        try await self.contract.adExtensions.query(
+            AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request.QueryHeaders(account: account),
+            AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request.Query(
+                adExtensionIdFilter: adExtensionIdFilter,
+                adExtensionStatusFilter: adExtensionStatusFilter,
+                adExtensionTypeFilter: adExtensionTypeFilter,
+                adGroupIdFilter: adGroupIdFilter,
+                adIdFilter: adIdFilter,
+                adProductFilter: adProductFilter,
+                maxResults: maxResults,
+                nextToken: nextToken,
+                stateFilter: stateFilter
+            )
+        )
     }
 
     public func update(
-        _ headers: AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request.UpdateHeaders,
-        _ request: AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request.Update
+        adExtensions: [Amazon.Ads.Sponsored.Products.Global.AdExtensionUpdate],
+        account: String
     ) async throws(Amazon.Ads.Sponsored.Products.Global.Failure) -> Amazon.Ads.Sponsored.Products.Global.AdExtensionMultiStatusResponseWithPartialErrors {
-        try await self.contract.adExtensions.update(headers, request)
+        try await self.contract.adExtensions.update(
+            AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request.UpdateHeaders(account: account),
+            AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request.Update(adExtensions: adExtensions)
+        )
     }
 }

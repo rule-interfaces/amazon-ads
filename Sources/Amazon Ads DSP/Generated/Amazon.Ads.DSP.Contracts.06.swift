@@ -41,7 +41,7 @@ extension AmazonAdsDSPContracts.API.GeoLocations {
 }
 
 extension AmazonAdsDSPContracts.API.GeoLocations.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var account: String?
         public var manager: String?
 

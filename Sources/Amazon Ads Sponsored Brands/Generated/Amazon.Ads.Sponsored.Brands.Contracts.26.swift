@@ -12,9 +12,14 @@ extension Amazon.Ads.Sponsored.Brands.Path {
 
 extension Amazon.Ads.Sponsored.Brands.Path.RecommendationTypes {
     public func query(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.RecommendationTypes.Request.QueryHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.RecommendationTypes.Request.Query
+        maxResults: Int32? = nil,
+        nextToken: String? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.RecommendationTypeSuccessResponse {
-        try await self.contract.recommendationTypes.query(headers, request)
+        try await self.contract.recommendationTypes.query(
+            AmazonAdsSponsoredBrandsContracts.API.RecommendationTypes.Request.QueryHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.RecommendationTypes.Request.Query(maxResults: maxResults, nextToken: nextToken)
+        )
     }
 }

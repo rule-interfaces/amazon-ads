@@ -12,9 +12,12 @@ extension Amazon.Ads.DSP.Path {
 
 extension Amazon.Ads.DSP.Path.CampaignForecasts {
     public func retrieve(
-        _ headers: AmazonAdsDSPContracts.API.CampaignForecasts.Request.RetrieveHeaders,
-        _ request: AmazonAdsDSPContracts.API.CampaignForecasts.Request.Retrieve
+        campaignForecastDescriptions: [Amazon.Ads.DSP.CampaignForecastDescription],
+        account: String
     ) async throws(Amazon.Ads.DSP.Failure) -> Amazon.Ads.DSP.CampaignForecastMultiStatusResponse {
-        try await self.contract.campaignForecasts.retrieve(headers, request)
+        try await self.contract.campaignForecasts.retrieve(
+            AmazonAdsDSPContracts.API.CampaignForecasts.Request.RetrieveHeaders(account: account),
+            AmazonAdsDSPContracts.API.CampaignForecasts.Request.Retrieve(campaignForecastDescriptions: campaignForecastDescriptions)
+        )
     }
 }

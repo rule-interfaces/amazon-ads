@@ -1,4 +1,5 @@
 public import Amazon_Ads_DSP_Types
+public import Amazon_Ads_DSP_Types_1
 
 extension Amazon.Ads.DSP.Path {
     public struct AdGroups: Sendable {
@@ -11,24 +12,33 @@ extension Amazon.Ads.DSP.Path {
 }
 
 extension Amazon.Ads.DSP.Path.AdGroups {
-    public func create(
-        _ headers: AmazonAdsDSPContracts.API.AdGroups.Request.CreateHeaders,
-        _ request: AmazonAdsDSPContracts.API.AdGroups.Request.Create
-    ) async throws(Amazon.Ads.DSP.Failure) -> Amazon.Ads.DSP.AdGroupMultiStatusResponse {
-        try await self.contract.adGroups.create(headers, request)
+    public func create(adGroups: [Amazon.Ads.DSP.AdGroupCreate], account: String) async throws(Amazon.Ads.DSP.Failure) -> Amazon.Ads.DSP.AdGroupMultiStatusResponse {
+        try await self.contract.adGroups.create(AmazonAdsDSPContracts.API.AdGroups.Request.CreateHeaders(account: account), AmazonAdsDSPContracts.API.AdGroups.Request.Create(adGroups: adGroups))
     }
 
     public func query(
-        _ headers: AmazonAdsDSPContracts.API.AdGroups.Request.QueryHeaders,
-        _ request: AmazonAdsDSPContracts.API.AdGroups.Request.Query
+        adProductFilter: Amazon.Ads.DSP.AdGroupAdProductFilter,
+        account: String,
+        adGroupIdFilter: Amazon.Ads.DSP.AdGroupAdGroupIdFilter? = nil,
+        campaignIdFilter: Amazon.Ads.DSP.AdGroupCampaignIdFilter? = nil,
+        maxResults: Int32? = nil,
+        nextToken: String? = nil,
+        stateFilter: Amazon.Ads.DSP.AdGroupStateFilter? = nil
     ) async throws(Amazon.Ads.DSP.Failure) -> Amazon.Ads.DSP.AdGroupSuccessResponse {
-        try await self.contract.adGroups.query(headers, request)
+        try await self.contract.adGroups.query(
+            AmazonAdsDSPContracts.API.AdGroups.Request.QueryHeaders(account: account),
+            AmazonAdsDSPContracts.API.AdGroups.Request.Query(
+                adProductFilter: adProductFilter,
+                adGroupIdFilter: adGroupIdFilter,
+                campaignIdFilter: campaignIdFilter,
+                maxResults: maxResults,
+                nextToken: nextToken,
+                stateFilter: stateFilter
+            )
+        )
     }
 
-    public func update(
-        _ headers: AmazonAdsDSPContracts.API.AdGroups.Request.UpdateHeaders,
-        _ request: AmazonAdsDSPContracts.API.AdGroups.Request.Update
-    ) async throws(Amazon.Ads.DSP.Failure) -> Amazon.Ads.DSP.AdGroupMultiStatusResponse {
-        try await self.contract.adGroups.update(headers, request)
+    public func update(adGroups: [Amazon.Ads.DSP.AdGroupUpdate], account: String) async throws(Amazon.Ads.DSP.Failure) -> Amazon.Ads.DSP.AdGroupMultiStatusResponse {
+        try await self.contract.adGroups.update(AmazonAdsDSPContracts.API.AdGroups.Request.UpdateHeaders(account: account), AmazonAdsDSPContracts.API.AdGroups.Request.Update(adGroups: adGroups))
     }
 }

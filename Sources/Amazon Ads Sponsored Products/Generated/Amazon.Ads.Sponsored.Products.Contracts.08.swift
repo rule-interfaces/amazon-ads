@@ -12,23 +12,53 @@ extension Amazon.Ads.Sponsored.Products.Path {
 
 extension Amazon.Ads.Sponsored.Products.Path.AdExtensions {
     public func create(
-        _ headers: AmazonAdsSponsoredProductsContracts.API.AdExtensions.Request.CreateHeaders,
-        _ request: AmazonAdsSponsoredProductsContracts.API.AdExtensions.Request.Create
+        adExtensions: [Amazon.Ads.Sponsored.Products.AdExtensionCreate],
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Products.Failure) -> Amazon.Ads.Sponsored.Products.AdExtensionMultiStatusResponse {
-        try await self.contract.adExtensions.create(headers, request)
+        try await self.contract.adExtensions.create(
+            AmazonAdsSponsoredProductsContracts.API.AdExtensions.Request.CreateHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredProductsContracts.API.AdExtensions.Request.Create(adExtensions: adExtensions)
+        )
     }
 
     public func query(
-        _ headers: AmazonAdsSponsoredProductsContracts.API.AdExtensions.Request.QueryHeaders,
-        _ request: AmazonAdsSponsoredProductsContracts.API.AdExtensions.Request.Query
+        adExtensionIdFilter: Amazon.Ads.Sponsored.Products.AdExtensionAdExtensionIdFilter? = nil,
+        adExtensionStatusFilter: Amazon.Ads.Sponsored.Products.AdExtensionAdExtensionStatusFilter? = nil,
+        adExtensionTypeFilter: Amazon.Ads.Sponsored.Products.AdExtensionAdExtensionTypeFilter? = nil,
+        adGroupIdFilter: Amazon.Ads.Sponsored.Products.AdExtensionAdGroupIdFilter? = nil,
+        adIdFilter: Amazon.Ads.Sponsored.Products.AdExtensionAdIdFilter? = nil,
+        adProductFilter: Amazon.Ads.Sponsored.Products.AdExtensionAdProductFilter? = nil,
+        maxResults: Int32? = nil,
+        nextToken: String? = nil,
+        stateFilter: Amazon.Ads.Sponsored.Products.AdExtensionStateFilter? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Products.Failure) -> Amazon.Ads.Sponsored.Products.AdExtensionSuccessResponse {
-        try await self.contract.adExtensions.query(headers, request)
+        try await self.contract.adExtensions.query(
+            AmazonAdsSponsoredProductsContracts.API.AdExtensions.Request.QueryHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredProductsContracts.API.AdExtensions.Request.Query(
+                adExtensionIdFilter: adExtensionIdFilter,
+                adExtensionStatusFilter: adExtensionStatusFilter,
+                adExtensionTypeFilter: adExtensionTypeFilter,
+                adGroupIdFilter: adGroupIdFilter,
+                adIdFilter: adIdFilter,
+                adProductFilter: adProductFilter,
+                maxResults: maxResults,
+                nextToken: nextToken,
+                stateFilter: stateFilter
+            )
+        )
     }
 
     public func update(
-        _ headers: AmazonAdsSponsoredProductsContracts.API.AdExtensions.Request.UpdateHeaders,
-        _ request: AmazonAdsSponsoredProductsContracts.API.AdExtensions.Request.Update
+        adExtensions: [Amazon.Ads.Sponsored.Products.AdExtensionUpdate],
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Products.Failure) -> Amazon.Ads.Sponsored.Products.AdExtensionMultiStatusResponse {
-        try await self.contract.adExtensions.update(headers, request)
+        try await self.contract.adExtensions.update(
+            AmazonAdsSponsoredProductsContracts.API.AdExtensions.Request.UpdateHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredProductsContracts.API.AdExtensions.Request.Update(adExtensions: adExtensions)
+        )
     }
 }

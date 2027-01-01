@@ -12,30 +12,43 @@ extension Amazon.Ads.DSP.Path {
 
 extension Amazon.Ads.DSP.Path.LocationIndexes {
     public func create(
-        _ headers: AmazonAdsDSPContracts.API.LocationIndexes.Request.CreateHeaders,
-        _ request: AmazonAdsDSPContracts.API.LocationIndexes.Request.Create
+        locationIndexes: [Amazon.Ads.DSP.LocationIndexCreate],
+        account: String? = nil,
+        manager: String? = nil
     ) async throws(Amazon.Ads.DSP.Failure) -> Amazon.Ads.DSP.LocationIndexMultiStatusResponse {
-        try await self.contract.locationIndexes.create(headers, request)
+        try await self.contract.locationIndexes.create(
+            AmazonAdsDSPContracts.API.LocationIndexes.Request.CreateHeaders(account: account, manager: manager),
+            AmazonAdsDSPContracts.API.LocationIndexes.Request.Create(locationIndexes: locationIndexes)
+        )
     }
 
     public func list(
-        _ query: AmazonAdsDSPContracts.API.LocationIndexes.Request.ListQuery,
-        _ headers: AmazonAdsDSPContracts.API.LocationIndexes.Request.ListHeaders
+        nextToken: String? = nil,
+        maxResults: Int32? = nil,
+        account: String? = nil,
+        manager: String? = nil
     ) async throws(Amazon.Ads.DSP.Failure) -> Amazon.Ads.DSP.LocationIndexSuccessResponse {
-        try await self.contract.locationIndexes.list(query, headers)
+        try await self.contract.locationIndexes.list(
+            AmazonAdsDSPContracts.API.LocationIndexes.Request.ListQuery(nextToken: nextToken, maxResults: maxResults),
+            AmazonAdsDSPContracts.API.LocationIndexes.Request.ListHeaders(account: account, manager: manager)
+        )
     }
 
-    public func retrieve(
-        _ headers: AmazonAdsDSPContracts.API.LocationIndexes.Request.RetrieveHeaders,
-        _ request: AmazonAdsDSPContracts.API.LocationIndexes.Request.Retrieve
-    ) async throws(Amazon.Ads.DSP.Failure) -> Amazon.Ads.DSP.LocationIndexMultiStatusResponse {
-        try await self.contract.locationIndexes.retrieve(headers, request)
+    public func retrieve(indexIds: [String], account: String? = nil, manager: String? = nil) async throws(Amazon.Ads.DSP.Failure) -> Amazon.Ads.DSP.LocationIndexMultiStatusResponse {
+        try await self.contract.locationIndexes.retrieve(
+            AmazonAdsDSPContracts.API.LocationIndexes.Request.RetrieveHeaders(account: account, manager: manager),
+            AmazonAdsDSPContracts.API.LocationIndexes.Request.Retrieve(indexIds: indexIds)
+        )
     }
 
     public func update(
-        _ headers: AmazonAdsDSPContracts.API.LocationIndexes.Request.UpdateHeaders,
-        _ request: AmazonAdsDSPContracts.API.LocationIndexes.Request.Update
+        locationIndexes: [Amazon.Ads.DSP.LocationIndexUpdate],
+        account: String? = nil,
+        manager: String? = nil
     ) async throws(Amazon.Ads.DSP.Failure) -> Amazon.Ads.DSP.LocationIndexMultiStatusResponse {
-        try await self.contract.locationIndexes.update(headers, request)
+        try await self.contract.locationIndexes.update(
+            AmazonAdsDSPContracts.API.LocationIndexes.Request.UpdateHeaders(account: account, manager: manager),
+            AmazonAdsDSPContracts.API.LocationIndexes.Request.Update(locationIndexes: locationIndexes)
+        )
     }
 }

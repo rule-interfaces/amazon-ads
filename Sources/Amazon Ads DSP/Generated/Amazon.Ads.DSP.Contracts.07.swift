@@ -83,7 +83,7 @@ extension AmazonAdsDSPContracts.API.LocationIndexes {
 }
 
 extension AmazonAdsDSPContracts.API.LocationIndexes.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var account: String?
         public var manager: String?
 
@@ -122,7 +122,7 @@ extension AmazonAdsDSPContracts.API.LocationIndexes.Request {
 }
 
 extension AmazonAdsDSPContracts.API.LocationIndexes.Request {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var account: String?
         public var manager: String?
 
@@ -134,7 +134,7 @@ extension AmazonAdsDSPContracts.API.LocationIndexes.Request {
 }
 
 extension AmazonAdsDSPContracts.API.LocationIndexes.Request {
-    public struct RetrieveHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RetrieveHeaders: Hashable, HTTP.Header.Record {
         public var account: String?
         public var manager: String?
 
@@ -158,7 +158,7 @@ extension AmazonAdsDSPContracts.API.LocationIndexes.Request {
 }
 
 extension AmazonAdsDSPContracts.API.LocationIndexes.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var account: String?
         public var manager: String?
 

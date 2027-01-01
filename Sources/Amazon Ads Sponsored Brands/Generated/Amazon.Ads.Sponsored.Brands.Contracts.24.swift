@@ -12,9 +12,13 @@ extension Amazon.Ads.Sponsored.Brands.Path {
 
 extension Amazon.Ads.Sponsored.Brands.Path.ReservedTargetPricings {
     public func create(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.ReservedTargetPricings.Request.CreateHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.ReservedTargetPricings.Request.Create
+        reservedTargetPricings: [Amazon.Ads.Sponsored.Brands.ReservedTargetPricingCreate],
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.ReservedTargetPricingMultiStatusResponse {
-        try await self.contract.reservedTargetPricings.create(headers, request)
+        try await self.contract.reservedTargetPricings.create(
+            AmazonAdsSponsoredBrandsContracts.API.ReservedTargetPricings.Request.CreateHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.ReservedTargetPricings.Request.Create(reservedTargetPricings: reservedTargetPricings)
+        )
     }
 }

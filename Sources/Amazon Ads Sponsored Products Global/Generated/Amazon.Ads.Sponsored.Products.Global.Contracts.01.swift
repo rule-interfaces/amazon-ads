@@ -69,7 +69,7 @@ extension AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions {
 }
 
 extension AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var account: String
 
         public init(account: String) {
@@ -91,7 +91,7 @@ extension AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request {
 }
 
 extension AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request {
-    public struct QueryHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct QueryHeaders: Hashable, HTTP.Header.Record {
         public var account: String
 
         public init(account: String) {
@@ -147,7 +147,7 @@ extension AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request {
 }
 
 extension AmazonAdsSponsoredProductsGlobalContracts.API.AdExtensions.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var account: String
 
         public init(account: String) {

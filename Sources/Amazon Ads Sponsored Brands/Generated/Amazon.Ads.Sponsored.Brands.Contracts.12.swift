@@ -41,7 +41,7 @@ extension AmazonAdsSponsoredBrandsContracts.API.RecommendationTypes {
 }
 
 extension AmazonAdsSponsoredBrandsContracts.API.RecommendationTypes.Request {
-    public struct QueryHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct QueryHeaders: Hashable, HTTP.Header.Record {
         public var account: String?
         public var profile: String?
 

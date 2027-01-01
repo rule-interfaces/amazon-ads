@@ -12,9 +12,13 @@ extension Amazon.Ads.DSP.Path {
 
 extension Amazon.Ads.DSP.Path.GeoLocations {
     public func create(
-        _ headers: AmazonAdsDSPContracts.API.GeoLocations.Request.CreateHeaders,
-        _ request: AmazonAdsDSPContracts.API.GeoLocations.Request.Create
+        geoLocations: [Amazon.Ads.DSP.GeoLocationCreate],
+        account: String? = nil,
+        manager: String? = nil
     ) async throws(Amazon.Ads.DSP.Failure) -> Amazon.Ads.DSP.GeoLocationMultiStatusResponse {
-        try await self.contract.geoLocations.create(headers, request)
+        try await self.contract.geoLocations.create(
+            AmazonAdsDSPContracts.API.GeoLocations.Request.CreateHeaders(account: account, manager: manager),
+            AmazonAdsDSPContracts.API.GeoLocations.Request.Create(geoLocations: geoLocations)
+        )
     }
 }

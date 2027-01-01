@@ -12,30 +12,66 @@ extension Amazon.Ads.Sponsored.Brands.Path {
 
 extension Amazon.Ads.Sponsored.Brands.Path.Targets {
     public func create(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.Targets.Request.CreateHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.Targets.Request.Create
+        targets: [Amazon.Ads.Sponsored.Brands.TargetCreate],
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.TargetMultiStatusResponse {
-        try await self.contract.targets.create(headers, request)
+        try await self.contract.targets.create(
+            AmazonAdsSponsoredBrandsContracts.API.Targets.Request.CreateHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.Targets.Request.Create(targets: targets)
+        )
     }
 
-    public func delete(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.Targets.Request.DeleteHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.Targets.Request.Delete
-    ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.TargetMultiStatusResponse {
-        try await self.contract.targets.delete(headers, request)
+    public func delete(targetIds: [String], account: String? = nil, profile: String? = nil) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.TargetMultiStatusResponse {
+        try await self.contract.targets.delete(
+            AmazonAdsSponsoredBrandsContracts.API.Targets.Request.DeleteHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.Targets.Request.Delete(targetIds: targetIds)
+        )
     }
 
     public func query(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.Targets.Request.QueryHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.Targets.Request.Query
+        adProductFilter: Amazon.Ads.Sponsored.Brands.TargetAdProductFilter,
+        adGroupIdFilter: Amazon.Ads.Sponsored.Brands.TargetAdGroupIdFilter? = nil,
+        campaignIdFilter: Amazon.Ads.Sponsored.Brands.TargetCampaignIdFilter? = nil,
+        keywordFilter: Amazon.Ads.Sponsored.Brands.TargetKeywordFilter? = nil,
+        matchTypeFilter: Amazon.Ads.Sponsored.Brands.TargetMatchTypeFilter? = nil,
+        maxResults: Int32? = nil,
+        nativeLanguageLocaleFilter: Amazon.Ads.Sponsored.Brands.TargetLanguageLocaleFilter? = nil,
+        negativeFilter: Amazon.Ads.Sponsored.Brands.TargetNegativeFilter? = nil,
+        nextToken: String? = nil,
+        stateFilter: Amazon.Ads.Sponsored.Brands.TargetStateFilter? = nil,
+        targetIdFilter: Amazon.Ads.Sponsored.Brands.TargetTargetIdFilter? = nil,
+        targetTypeFilter: Amazon.Ads.Sponsored.Brands.TargetTargetTypeFilter? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.TargetSuccessResponse {
-        try await self.contract.targets.query(headers, request)
+        try await self.contract.targets.query(
+            AmazonAdsSponsoredBrandsContracts.API.Targets.Request.QueryHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.Targets.Request.Query(
+                adProductFilter: adProductFilter,
+                adGroupIdFilter: adGroupIdFilter,
+                campaignIdFilter: campaignIdFilter,
+                keywordFilter: keywordFilter,
+                matchTypeFilter: matchTypeFilter,
+                maxResults: maxResults,
+                nativeLanguageLocaleFilter: nativeLanguageLocaleFilter,
+                negativeFilter: negativeFilter,
+                nextToken: nextToken,
+                stateFilter: stateFilter,
+                targetIdFilter: targetIdFilter,
+                targetTypeFilter: targetTypeFilter
+            )
+        )
     }
 
     public func update(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.Targets.Request.UpdateHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.Targets.Request.Update
+        targets: [Amazon.Ads.Sponsored.Brands.TargetUpdate],
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.TargetMultiStatusResponse {
-        try await self.contract.targets.update(headers, request)
+        try await self.contract.targets.update(
+            AmazonAdsSponsoredBrandsContracts.API.Targets.Request.UpdateHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.Targets.Request.Update(targets: targets)
+        )
     }
 }

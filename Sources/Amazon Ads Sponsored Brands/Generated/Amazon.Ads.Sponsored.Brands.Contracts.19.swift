@@ -12,30 +12,49 @@ extension Amazon.Ads.Sponsored.Brands.Path {
 
 extension Amazon.Ads.Sponsored.Brands.Path.AdvertisingDeals {
     public func create(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.CreateHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.Create
+        advertisingDeals: [Amazon.Ads.Sponsored.Brands.AdvertisingDealCreate]? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.AdvertisingDealMultiStatusResponse {
-        try await self.contract.advertisingDeals.create(headers, request)
+        try await self.contract.advertisingDeals.create(
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.CreateHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.Create(advertisingDeals: advertisingDeals)
+        )
     }
 
     public func delete(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.DeleteHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.Delete
+        advertisingDealIds: [String]? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.AdvertisingDealMultiStatusResponse {
-        try await self.contract.advertisingDeals.delete(headers, request)
+        try await self.contract.advertisingDeals.delete(
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.DeleteHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.Delete(advertisingDealIds: advertisingDealIds)
+        )
     }
 
     public func query(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.QueryHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.Query
+        advertisingDealIdFilter: Amazon.Ads.Sponsored.Brands.AdvertisingDealAdvertisingDealIdFilter? = nil,
+        maxResults: Int32? = nil,
+        nameFilter: Amazon.Ads.Sponsored.Brands.AdvertisingDealNameFilter? = nil,
+        nextToken: String? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.AdvertisingDealSuccessResponse {
-        try await self.contract.advertisingDeals.query(headers, request)
+        try await self.contract.advertisingDeals.query(
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.QueryHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.Query(advertisingDealIdFilter: advertisingDealIdFilter, maxResults: maxResults, nameFilter: nameFilter, nextToken: nextToken)
+        )
     }
 
     public func update(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.UpdateHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.Update
+        advertisingDeals: [Amazon.Ads.Sponsored.Brands.AdvertisingDealUpdate]? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.AdvertisingDealMultiStatusResponse {
-        try await self.contract.advertisingDeals.update(headers, request)
+        try await self.contract.advertisingDeals.update(
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.UpdateHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDeals.Request.Update(advertisingDeals: advertisingDeals)
+        )
     }
 }

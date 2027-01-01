@@ -41,7 +41,7 @@ extension AmazonAdsSponsoredBrandsContracts.API.KeywordReservationValidations {
 }
 
 extension AmazonAdsSponsoredBrandsContracts.API.KeywordReservationValidations.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var account: String?
         public var profile: String?
 

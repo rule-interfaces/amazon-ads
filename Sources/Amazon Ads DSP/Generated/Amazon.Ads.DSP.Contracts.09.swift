@@ -41,7 +41,7 @@ extension AmazonAdsDSPContracts.API.CampaignForecasts {
 }
 
 extension AmazonAdsDSPContracts.API.CampaignForecasts.Request {
-    public struct RetrieveHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RetrieveHeaders: Hashable, HTTP.Header.Record {
         public var account: String
 
         public init(account: String) {

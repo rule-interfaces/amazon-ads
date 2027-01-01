@@ -12,30 +12,60 @@ extension Amazon.Ads.Sponsored.Products.Path {
 
 extension Amazon.Ads.Sponsored.Products.Path.AdGroups {
     public func create(
-        _ headers: AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.CreateHeaders,
-        _ request: AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.Create
+        adGroups: [Amazon.Ads.Sponsored.Products.AdGroupCreate],
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Products.Failure) -> Amazon.Ads.Sponsored.Products.AdGroupMultiStatusResponse {
-        try await self.contract.adGroups.create(headers, request)
+        try await self.contract.adGroups.create(
+            AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.CreateHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.Create(adGroups: adGroups)
+        )
     }
 
     public func delete(
-        _ headers: AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.DeleteHeaders,
-        _ request: AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.Delete
+        adGroupIds: [String],
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Products.Failure) -> Amazon.Ads.Sponsored.Products.AdGroupMultiStatusResponse {
-        try await self.contract.adGroups.delete(headers, request)
+        try await self.contract.adGroups.delete(
+            AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.DeleteHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.Delete(adGroupIds: adGroupIds)
+        )
     }
 
     public func query(
-        _ headers: AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.QueryHeaders,
-        _ request: AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.Query
+        adProductFilter: Amazon.Ads.Sponsored.Products.AdGroupAdProductFilter,
+        adGroupIdFilter: Amazon.Ads.Sponsored.Products.AdGroupAdGroupIdFilter? = nil,
+        campaignIdFilter: Amazon.Ads.Sponsored.Products.AdGroupCampaignIdFilter? = nil,
+        maxResults: Int32? = nil,
+        nameFilter: Amazon.Ads.Sponsored.Products.AdGroupNameFilter? = nil,
+        nextToken: String? = nil,
+        stateFilter: Amazon.Ads.Sponsored.Products.AdGroupStateFilter? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Products.Failure) -> Amazon.Ads.Sponsored.Products.AdGroupSuccessResponse {
-        try await self.contract.adGroups.query(headers, request)
+        try await self.contract.adGroups.query(
+            AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.QueryHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.Query(
+                adProductFilter: adProductFilter,
+                adGroupIdFilter: adGroupIdFilter,
+                campaignIdFilter: campaignIdFilter,
+                maxResults: maxResults,
+                nameFilter: nameFilter,
+                nextToken: nextToken,
+                stateFilter: stateFilter
+            )
+        )
     }
 
     public func update(
-        _ headers: AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.UpdateHeaders,
-        _ request: AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.Update
+        adGroups: [Amazon.Ads.Sponsored.Products.AdGroupUpdate],
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Products.Failure) -> Amazon.Ads.Sponsored.Products.AdGroupMultiStatusResponse {
-        try await self.contract.adGroups.update(headers, request)
+        try await self.contract.adGroups.update(
+            AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.UpdateHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredProductsContracts.API.AdGroups.Request.Update(adGroups: adGroups)
+        )
     }
 }

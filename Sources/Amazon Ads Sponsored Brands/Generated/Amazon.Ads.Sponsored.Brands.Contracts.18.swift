@@ -12,23 +12,37 @@ extension Amazon.Ads.Sponsored.Brands.Path {
 
 extension Amazon.Ads.Sponsored.Brands.Path.AdvertisingDealTargets {
     public func create(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDealTargets.Request.CreateHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDealTargets.Request.Create
+        advertisingDealTargets: [Amazon.Ads.Sponsored.Brands.AdvertisingDealTargetCreate]? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.AdvertisingDealTargetMultiStatusResponse {
-        try await self.contract.advertisingDealTargets.create(headers, request)
+        try await self.contract.advertisingDealTargets.create(
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDealTargets.Request.CreateHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDealTargets.Request.Create(advertisingDealTargets: advertisingDealTargets)
+        )
     }
 
     public func delete(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDealTargets.Request.DeleteHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDealTargets.Request.Delete
+        advertisingDealTargetIds: [String]? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.AdvertisingDealTargetMultiStatusResponse {
-        try await self.contract.advertisingDealTargets.delete(headers, request)
+        try await self.contract.advertisingDealTargets.delete(
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDealTargets.Request.DeleteHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDealTargets.Request.Delete(advertisingDealTargetIds: advertisingDealTargetIds)
+        )
     }
 
     public func query(
-        _ headers: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDealTargets.Request.QueryHeaders,
-        _ request: AmazonAdsSponsoredBrandsContracts.API.AdvertisingDealTargets.Request.Query
+        advertisingDealIdFilter: Amazon.Ads.Sponsored.Brands.AdvertisingDealTargetAdvertisingDealIdFilter,
+        maxResults: Int32? = nil,
+        nextToken: String? = nil,
+        account: String? = nil,
+        profile: String? = nil
     ) async throws(Amazon.Ads.Sponsored.Brands.Failure) -> Amazon.Ads.Sponsored.Brands.AdvertisingDealTargetSuccessResponse {
-        try await self.contract.advertisingDealTargets.query(headers, request)
+        try await self.contract.advertisingDealTargets.query(
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDealTargets.Request.QueryHeaders(account: account, profile: profile),
+            AmazonAdsSponsoredBrandsContracts.API.AdvertisingDealTargets.Request.Query(advertisingDealIdFilter: advertisingDealIdFilter, maxResults: maxResults, nextToken: nextToken)
+        )
     }
 }
