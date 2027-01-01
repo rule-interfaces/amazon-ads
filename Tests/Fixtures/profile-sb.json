@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/unified-api-sb.json",
   "namespace": "Amazon.Ads.Sponsored.Brands",
   "module": "Amazon Ads Sponsored Brands",
   "outer": "Amazon Ads",

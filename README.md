@@ -291,4 +291,4 @@ Amazon turns the six calls on commitments of Amazon DSP off in August 2027, and 
 
 ### Writing the code again
 
-`swift run --traits Generator "Amazon Ads Generator" generate --description Tests/Fixtures/unified-api-sp.json --profile Tests/Fixtures/sp/profile.json --record Tests/Fixtures/sp/record.json` writes the code of one description, and so for `sb`, `spglobal` and `dsp`.
+`swift run --traits Generator "Amazon Ads Generator" generate` writes the code of all four descriptions again.

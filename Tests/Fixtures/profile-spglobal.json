@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/unified-api-spglobal.json",
   "namespace": "Amazon.Ads.Sponsored.Products.Global",
   "module": "Amazon Ads Sponsored Products Global",
   "outer": "Amazon Ads",

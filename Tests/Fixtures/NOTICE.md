@@ -20,7 +20,7 @@ The code generated from the files (the folders `Generated` of `Sources` and `Tes
 
 ## What the profiles change
 
-Each description has a folder with its `profile.json`, which the generator reads, and its `record.json`, which keeps the names.
+`profile.json` holds what the generator is told about Sponsored Products and `record.json` the names it gave; for `sb`, `spglobal` and `dsp` they are `profile-<name>.json` and `record-<name>.json`.
 
 - The six calls on commitments of Amazon DSP are marked deprecated, with the date on which Amazon turns them off. The files do not flag them.
 - A location index in a reply may lack `indexData`. The file requires it, but its own three example replies do not hold it.
