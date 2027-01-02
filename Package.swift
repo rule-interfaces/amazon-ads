@@ -273,6 +273,7 @@ let package = Package(
             name: "Amazon Ads Test Support Tests",
             dependencies: [
                 .target(name: "Amazon Ads DSP"),
+                .target(name: "Amazon Ads Sponsored Products Global"),
                 .target(name: "Amazon Ads Test Support"),
             ]
         ),
